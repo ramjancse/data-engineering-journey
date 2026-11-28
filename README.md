@@ -1,16 +1,18 @@
-# আমার Data Engineering যাত্রা
+# My Data Engineering Journey 🚀
 
-Ostad Data Engineering Bootcamp, ব্যাচ ০১ — অক্টোবর ২০২৬ থেকে। এখানে আমার ছয় মাসের শেখা, অনুশীলন, অ্যাসাইনমেন্ট এবং প্রজেক্টগুলো সংরক্ষণ করব।
+Ostad Data Engineering Bootcamp, Batch 01 — October 2026.
 
-## আমি কে
+This repository documents my six-month learning journey, practical exercises, assignments, and projects as I transition into Data Engineering.
 
-আমি **Ramjan Ali**, একজন Full Stack Developer এবং Technology Enthusiast। Web Application Development, Backend Engineering, Database Management এবং Website Maintenance নিয়ে কাজ করার অভিজ্ঞতা রয়েছে।
+## 👨‍💻 About Me
 
-আমার মূল প্রযুক্তিগত দক্ষতার মধ্যে রয়েছে PHP, Laravel, JavaScript, React.js, Node.js এবং Next.js। Backend development-এর পাশাপাশি REST API তৈরি, Database Design, Data Integration এবং Frontend Development নিয়েও কাজ করি।
+I'm **Ramjan Ali**, a Full Stack Developer and Technology Enthusiast with practical experience in Web Application Development, Backend Engineering, Database Management, and Website Maintenance.
 
-WordPress-based website development, theme customization, plugin development, eCommerce management এবং large-scale website maintenance-এও আমার বাস্তব অভিজ্ঞতা রয়েছে। বিভিন্ন প্রজেক্টে 450+ ওয়েবসাইটের development ও maintenance কার্যক্রমে কাজ করার অভিজ্ঞতা অর্জন করেছি।
+My technical background includes PHP, Laravel, JavaScript, React.js, Node.js, and Next.js. I also have experience in REST API development, Database Design, Data Integration, and Frontend Development.
 
-### Technical Skills
+Additionally, I have worked extensively with WordPress development, theme customization, plugin development, eCommerce management, and large-scale website maintenance, contributing to projects involving 450+ websites.
+
+## 🛠️ Technical Skills
 
 - **Backend:** PHP, Laravel, Node.js, Express.js, Python (Django, Flask, FastAPI)
 - **Frontend:** JavaScript, React.js, Redux, Next.js, HTML, CSS, Bootstrap
@@ -18,41 +20,57 @@ WordPress-based website development, theme customization, plugin development, eC
 - **CMS:** WordPress, Elementor, Custom Theme & Plugin Development
 - **DevOps & Deployment:** Docker, Docker Compose, Nginx, Linux, PM2
 - **Version Control & CI/CD:** Git, GitHub, GitHub Actions
-- **Other Areas:** REST API Development, Database Management, Website Optimization, Server Configuration
+- **Other:** REST API Development, Database Management, Website Optimization, Server Configuration
 
-### Currently Learning
+## 📚 Currently Learning
 
-বর্তমানে Data Engineering-এর দিকে নিজের দক্ষতা সম্প্রসারণ করছি। Python, SQL, ETL, Data Pipelines এবং Data Processing নিয়ে নিয়মিত শিখছি ও হাতে-কলমে অনুশীলন করছি।
+I'm expanding my technical expertise into Data Engineering, focusing on:
 
-আমার লক্ষ্য হলো Software Development-এর পূর্ব অভিজ্ঞতাকে কাজে লাগিয়ে বাস্তবভিত্তিক Data Engineering Solutions তৈরি করা এবং ভবিষ্যতে একজন দক্ষ Data Engineer হিসেবে আন্তর্জাতিক পর্যায়ে কাজ করা।
+- Python for Data Engineering
+- SQL and Database Management
+- ETL Processes and Data Pipelines
+- Data Processing and Transformation
+- Linux and Command Line
+- Git and GitHub Workflows
 
-## এখন পর্যন্ত যা শিখেছি
+## 📅 Learning Progress
 
-| সপ্তাহ | বিষয় | কাজ |
+| Week | Topics | Practical Work |
 |---|---|---|
-| ১ | Data Engineering-এর পরিচয়, Linux command line | Linux commands practice |
-| ২ | Git, GitHub, Python-এর শুরু | Git repository setup, README, Git commands |
-| ৩ | Python loops, conditions, functions, return values, dictionaries এবং modules | Payment-wise sales calculation, function-based code refactoring এবং custom Python module তৈরি |
+| 01 | Introduction to Data Engineering, Linux | Linux command-line practice |
+| 02 | Git, GitHub, Python Fundamentals | Repository setup, README, Git commands |
+| 03 | Python Loops, Conditions, Functions, Dictionaries, Modules | Payment-wise sales calculation, code refactoring, custom Python module |
+| 04 | File Handling, CSV, JSON, Data Aggregation | Sales data processing, CSV generation and validation, JSON reporting |
 
-## কী দিয়ে কাজ করি
+## 💻 Technologies & Tools
 
-Python · SQL · Linux · Git · GitHub
+`Python` `SQL` `Linux` `Git` `GitHub` `PostgreSQL` `MySQL` `Docker`
 
-**বর্তমানে অনুশীলন করছি:**
-- Python functions এবং modular programming
-- Data processing using loops and dictionaries
-- File handling
-- Git এবং GitHub workflow
+## 🎯 My Goals
 
-সপ্তাহে সপ্তাহে নতুন শেখা প্রযুক্তি ও দক্ষতা এই তালিকায় যোগ করব।
+- Build real-world Data Engineering projects.
+- Develop ETL workflows and data pipelines.
+- Gain deeper knowledge of databases and data processing.
+- Strengthen Python and SQL skills.
+- Prepare for international Remote Data Engineering opportunities.
 
-## আমার লক্ষ্য
+## 📂 Repository Structure
 
-- বাস্তবভিত্তিক Data Engineering projects তৈরি করা।
-- ETL এবং Data Pipeline নিয়ে কাজ করা।
-- Database ও Data Processing সম্পর্কে গভীর জ্ঞান অর্জন করা।
-- আন্তর্জাতিক পর্যায়ে Remote Data Engineering role-এর জন্য নিজেকে প্রস্তুত করা।
+```text
+data-engineering-journey/
+├── week-01/
+├── week-02/
+├── week-03/
+├── week-04/
+└── README.md
+```
 
-## যোগাযোগ
+Each week's folder contains relevant exercises, assignments, source code, and documentation.
 
-LinkedIn: [https://www.linkedin.com/in/ramjanalideveloper/](https://www.linkedin.com/in/ramjanalideveloper/)
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Ramjan Ali](https://www.linkedin.com/in/ramjanalideveloper/)
+
+---
+
+*Learning consistently, building practically, and growing towards becoming a Data Engineer.*
