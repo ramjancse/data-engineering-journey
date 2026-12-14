@@ -30,10 +30,12 @@ I'm expanding my technical expertise into Data Engineering, focusing on:
 - SQL and Database Management
 - ETL Processes and Data Pipelines
 - Data Extraction, Transformation, and Loading
-- Data Validation and Quality Checks
+- Data Validation and Data Quality Checks
 - Exception Handling and Logging
 - Object-Oriented Programming for ETL Architecture
 - Retry Mechanisms and Fault-Tolerant Pipelines
+- Configuration Management using YAML and Environment Variables
+- CLI Development using Python argparse
 - Linux and Command Line
 - Git and GitHub Workflows
 
@@ -46,10 +48,11 @@ I'm expanding my technical expertise into Data Engineering, focusing on:
 | 03 | Python Loops, Conditions, Functions, Dictionaries, Modules | Payment-wise sales calculation, code refactoring, custom Python module |
 | 04 | File Handling, CSV, JSON, Data Aggregation | Sales data processing, CSV generation and validation, JSON reporting |
 | 05 | Exception Handling, Logging, OOP, ETL Architecture, Retry Mechanisms | Built a robust data pipeline, implemented custom exceptions, validated dirty CSV data, developed Extractor/Transformer/Loader classes, added retry logic and CSV/JSON loaders |
+| 06 | Configuration Management, YAML, Environment Variables, CLI Development | Built a config-driven sales reporting CLI, implemented configuration precedence, added API key masking, DEBUG logging, and dependency management |
 
 ## 💻 Technologies & Tools
 
-`Python` `SQL` `Linux` `Git` `GitHub` `PostgreSQL` `MySQL` `Docker` `CSV` `JSON`
+`Python` `SQL` `Linux` `Git` `GitHub` `PostgreSQL` `MySQL` `Docker` `CSV` `JSON` `YAML` `argparse` `python-dotenv`
 
 ## 🎯 My Goals
 
@@ -72,11 +75,17 @@ data-engineering-journey/
 │   ├── robust_report.py
 │   ├── etl_classes.py
 │   └── sales_week3_dirty.csv
+├── week-06/
+│   ├── report.py
+│   ├── config.yaml
+│   ├── .env.example
+│   └── README.md
+├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
 
-Each week's folder contains relevant exercises, assignments, source code, and documentation. Generated output files are excluded from Git tracking where appropriate.
+Each week's folder contains relevant exercises, assignments, source code, and documentation. Generated output files and sensitive environment files are excluded from Git tracking where appropriate.
 
 ## 🤝 Connect With Me
 
